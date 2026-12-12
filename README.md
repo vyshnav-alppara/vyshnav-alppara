@@ -28,17 +28,25 @@
 - 🔧 &nbsp;
   ![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-333333?style=flat&logo=visual-studio-code&logoColor=007ACC)
   ![Android Studio](https://img.shields.io/badge/-Android%20Studio-333333?style=flat&logo=android-studio&logoColor=lightgreen)
- - 🖥 &nbsp;
+- 🖥 &nbsp;
   ![Figma](https://img.shields.io/badge/-figma-333333?style=flat&logo=figma)
- - 📱 &nbsp;
+- 📱 &nbsp;
    ![ Flutter](https://img.shields.io/badge/-flutter-333333?style=flat&logo=flutter&logoColor=007ACC)
 <br/>
+
+<h3> 📊 &nbsp;GitHub Stats</h3>
 
 <a href="https://github.com/vyshnav-alppara">
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vyshnav-alppara&theme=buefy&layout=compact" />
 </a>
 
-<br/>
+<br/><br/>
+
+<a href="https://github.com/vyshnav-alppara">
+  <img src="https://ghchart.rshah.org/vyshnav-alppara" alt="Vyshnav's GitHub Contribution Graph" />
+</a>
+
+<br/><br/>
 
 🔗 &nbsp;**Connect with me**
 <p align="left">
@@ -46,3 +54,4 @@
 <a href="https://twitter.com/vyshnav_alppara" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="vyshnav-alppara" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/vyshnav-alppara" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="vyshnav-alppara" height="30" width="40" /></a>
 <a href="https://instagram.com/vyshna_alppara" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="vyshnav-alppara" height="30" width="40" /></a>
+</p>
