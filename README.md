@@ -42,12 +42,6 @@
 
 <br/><br/>
 
-<a href="https://github.com/vyshnav-alppara">
-  <img src="https://ghchart.rshah.org/vyshnav-alppara" alt="Vyshnav's GitHub Contribution Graph" />
-</a>
-
-<br/><br/>
-
 🔗 &nbsp;**Connect with me**
 <p align="left">
 
